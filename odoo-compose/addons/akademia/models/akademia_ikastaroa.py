@@ -1,0 +1,9 @@
+from odoo import fields, models
+
+
+class Ikastaroa(models.Model):
+    _name = 'akademia.ikastaroa'
+    _description = 'Ikastaroa'
+
+    name = fields.Char(string="Izena", required=True)
+    deskribapena = fields.Text(string="Deskribapena")
