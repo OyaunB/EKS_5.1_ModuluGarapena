@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- ===== EKINTZAK (menuak baino lehen!) ===== -->
+    <record model="ir.actions.act_window" id="ikastaroa_list_action">
+        <field name="name">Ikastaroak</field>
+        <field name="res_model">akademia.ikastaroa</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Sortu lehenengo ikastaroa</p>
+        </field>
+    </record>
+
+    <!-- ===== MENUAK ===== -->
+    <menuitem id="menu_root" name="Akademia" sequence="10"/>
+    <menuitem id="ikastaroa_menu" name="Ikastaroak" parent="menu_root"
+              action="ikastaroa_list_action" sequence="10"/>
+</odoo>
