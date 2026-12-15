@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record model="akademia.ikastaroa" id="ikastaroa_a1">
+        <field name="name">A1 ikastaroa</field>
+        <field name="deskribapena">Hasierako maila.</field>
+    </record>
+    <record model="akademia.ikastaroa" id="ikastaroa_a2">
+        <field name="name">A2 ikastaroa</field>
+    </record>
+    <record model="akademia.ikastaroa" id="ikastaroa_b1">
+        <field name="name">B1 ikastaroa</field>
+        <field name="deskribapena">Erdi maila.</field>
+    </record>
+    <record model="akademia.ikastaroa" id="ikastaroa_b2">
+        <field name="name">B2 ikastaroa</field>
+    </record>
+    <record model="akademia.ikastaroa" id="ikastaroa_c1">
+        <field name="name">C1 ikastaroa</field>
+        <field name="deskribapena">Maila aurreratua.</field>
+    </record>
+</odoo>
