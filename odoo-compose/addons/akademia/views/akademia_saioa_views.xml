@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
 
+        <!-- ===== LISTA DE SAIOAK ===== -->
+    <record model="ir.ui.view" id="saioa_list_view">
+        <field name="name">akademia.saioa.list</field>
+        <field name="model">akademia.saioa</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="ikastaroa_id"/>
+                <field name="irakaslea_id"/>
+                <field name="hasiera_data"/>
+                <field name="iraupena"/>
+                <field name="ikasleak"/>
+            </list>
+        </field>
+    </record>
+
     <!-- ===== SAIOA: FORMULARIOA ===== -->
     <record model="ir.ui.view" id="saioa_form_view">
         <field name="name">akademia.saioa.form</field>
@@ -9,10 +25,16 @@
             <form string="Saioa">
                 <sheet>
                     <group>
-                        <field name="name"/>
-                        <field name="hasiera_data"/>
-                        <field name="iraupena"/>
-                        <field name="ikasleak"/>
+                        <group string="Orokorra">
+                            <field name="ikastaroa_id"/>
+                            <field name="name"/>
+                            <field name="irakaslea_id"/>
+                        </group>
+                        <group string="Datak eta asistentzia">
+                            <field name="hasiera_data"/>
+                            <field name="iraupena"/>
+                            <field name="ikasleak"/>
+                        </group>
                     </group>
                 </sheet>
             </form>

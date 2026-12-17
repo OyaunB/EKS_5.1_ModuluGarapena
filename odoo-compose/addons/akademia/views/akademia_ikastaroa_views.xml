@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
 
+    <!-- ===== LISTA DE IKASTAROAK ===== -->
+    <record model="ir.ui.view" id="ikastaroa_list_view">
+        <field name="name">akademia.ikastaroa.list</field>
+        <field name="model">akademia.ikastaroa</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="arduradun_id"/>
+            </list>
+        </field>
+    </record>
+
         <!-- ===== IKASTAROA: bistak ===== -->
     <record model="ir.ui.view" id="ikastaroa_form_view">
         <field name="name">akademia.ikastaroa.form</field>
@@ -11,6 +23,11 @@
                     <div class="oe_title">
                         <h1><field name="name" placeholder="Ikastaroaren izena"/></h1>
                     </div>
+
+                    <group>
+                        <field name="arduradun_id"/>
+                    </group>
+
                     <notebook>
                         <page string="Deskribapena">
                             <field name="deskribapena"/>

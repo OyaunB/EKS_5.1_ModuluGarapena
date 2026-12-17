@@ -13,3 +13,6 @@ class Saioa(models.Model):
         help="Iraupena egunetan"
     )
     ikasleak = fields.Integer(string="Ikasle kopurua")
+    irakaslea_id = fields.Many2one('res.partner', string="Irakaslea")
+    ikastaroa_id = fields.Many2one(
+        'akademia.ikastaroa', string="Ikastaroa", ondelete='cascade', required=True)

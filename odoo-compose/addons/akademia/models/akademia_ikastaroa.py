@@ -7,3 +7,5 @@ class Ikastaroa(models.Model):
 
     name = fields.Char(string="Izena", required=True)
     deskribapena = fields.Text(string="Deskribapena")
+    arduradun_id = fields.Many2one(
+    'res.users', string="Arduraduna", ondelete='set null', index=True)
