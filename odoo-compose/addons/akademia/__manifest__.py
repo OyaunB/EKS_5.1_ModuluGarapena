@@ -15,6 +15,7 @@ ikastaroak, saioak eta asistentzia.
     'security/ir.model.access.csv',
     'views/akademia_ikastaroa_views.xml',
     'views/akademia_saioa_views.xml',
+    'views/res_partner_views.xml',
     'data/akademia_ikastaroa_data.xml',
 ],
     'application': True,
