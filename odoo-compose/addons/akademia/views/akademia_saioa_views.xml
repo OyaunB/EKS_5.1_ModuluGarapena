@@ -36,6 +36,11 @@
                             <field name="ikasleak"/>
                         </group>
                     </group>
+                    <notebook>
+                        <page string="Ikasleak">
+                            <field name="ikasle_idak"/>
+                        </page>
+                    </notebook>
                 </sheet>
             </form>
         </field>
