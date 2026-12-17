@@ -35,6 +35,14 @@
                         <page string="Honi buruz">
                             <p>Hau notebook erabiltzeko adibide bat da.</p>
                         </page>
+                        <page string="Saioak">
+                            <field name="saio_idak">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="irakaslea_id"/>
+                                </list>
+                            </field>
+                        </page>
                     </notebook>
                 </sheet>
             </form>
