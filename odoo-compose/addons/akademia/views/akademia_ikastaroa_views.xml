@@ -1,5 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
+
+        <!-- ===== IKASTAROA: bistak ===== -->
+    <record model="ir.ui.view" id="ikastaroa_form_view">
+        <field name="name">akademia.ikastaroa.form</field>
+        <field name="model">akademia.ikastaroa</field>
+        <field name="arch" type="xml">
+            <form string="Ikastaroa">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="Ikastaroaren izena"/></h1>
+                    </div>
+                    <notebook>
+                        <page string="Deskribapena">
+                            <field name="deskribapena"/>
+                        </page>
+                        <page string="Honi buruz">
+                            <p>Hau notebook erabiltzeko adibide bat da.</p>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+        <record model="ir.ui.view" id="ikastaroa_search_view">
+        <field name="name">akademia.ikastaroa.search</field>
+        <field name="model">akademia.ikastaroa</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="deskribapena"/>
+            </search>
+        </field>
+    </record>
+
     <!-- ===== EKINTZAK (menuak baino lehen!) ===== -->
     <record model="ir.actions.act_window" id="ikastaroa_list_action">
         <field name="name">Ikastaroak</field>
