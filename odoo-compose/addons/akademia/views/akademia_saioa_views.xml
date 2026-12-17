@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- ===== SAIOA: FORMULARIOA ===== -->
+    <record model="ir.ui.view" id="saioa_form_view">
+        <field name="name">akademia.saioa.form</field>
+        <field name="model">akademia.saioa</field>
+        <field name="arch" type="xml">
+            <form string="Saioa">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="hasiera_data"/>
+                        <field name="iraupena"/>
+                        <field name="ikasleak"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- ===== EKINTZA ===== -->
+    <record model="ir.actions.act_window" id="saioa_list_action">
+        <field name="name">Saioak</field>
+        <field name="res_model">akademia.saioa</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- ===== MENU ===== -->
+    <menuitem id="saioa_menu" name="Saioak" parent="menu_root"
+              action="saioa_list_action" sequence="20"/>
+
+</odoo>
